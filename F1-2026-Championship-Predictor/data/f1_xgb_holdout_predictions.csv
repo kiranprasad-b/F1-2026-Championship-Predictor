@@ -1,0 +1,101 @@
+Team_Name,Scenario_ID,Actual_Points,Predicted_Points,Error,Abs_Error
+Alpine,1,301,318,-17,17
+Alpine,2,364,288,76,76
+Alpine,16,182,245,-63,63
+Alpine,27,253,273,-20,20
+Alpine,31,308,302,6,6
+Alpine,33,282,278,4,4
+Alpine,35,288,283,5,5
+Alpine,45,291,281,10,10
+Alpine,47,227,271,-44,44
+Aston Martin,17,298,366,-68,68
+Aston Martin,21,234,321,-87,87
+Aston Martin,22,447,344,103,103
+Aston Martin,23,314,352,-38,38
+Aston Martin,27,397,333,64,64
+Aston Martin,30,387,336,51,51
+Aston Martin,34,392,304,88,88
+Aston Martin,35,323,316,7,7
+Aston Martin,39,349,334,15,15
+Aston Martin,45,253,321,-68,68
+Aston Martin,47,331,364,-33,33
+Aston Martin,49,337,335,2,2
+Audi,2,186,209,-23,23
+Audi,5,245,232,13,13
+Audi,16,195,193,2,2
+Audi,19,275,245,30,30
+Audi,21,243,253,-10,10
+Audi,22,233,224,9,9
+Audi,24,263,245,18,18
+Audi,26,164,216,-52,52
+Audi,37,187,223,-36,36
+Audi,47,199,196,3,3
+Ferrari,2,530,441,89,89
+Ferrari,8,543,440,103,103
+Ferrari,10,508,472,36,36
+Ferrari,12,513,453,60,60
+Ferrari,16,498,442,56,56
+Ferrari,19,317,399,-82,82
+Ferrari,20,373,407,-34,34
+Ferrari,25,441,378,63,63
+Ferrari,31,422,422,0,0
+Ferrari,32,546,469,77,77
+Ferrari,34,465,435,30,30
+Ferrari,40,507,439,68,68
+Ferrari,41,522,466,56,56
+Ferrari,47,406,454,-48,48
+Ferrari,49,513,426,87,87
+Ferrari,50,473,430,43,43
+Haas,15,288,279,9,9
+Haas,16,249,269,-20,20
+Haas,21,281,286,-5,5
+Haas,26,341,291,50,50
+Haas,42,349,302,47,47
+McLaren,3,427,424,3,3
+McLaren,15,454,435,19,19
+McLaren,16,416,460,-44,44
+McLaren,28,531,435,96,96
+McLaren,29,383,508,-125,125
+McLaren,34,362,452,-90,90
+McLaren,35,611,433,178,178
+McLaren,50,475,475,0,0
+Mercedes,2,299,428,-129,129
+Mercedes,17,496,401,95,95
+Mercedes,32,415,460,-45,45
+Mercedes,37,431,435,-4,4
+Mercedes,42,482,435,47,47
+Mercedes,43,492,450,42,42
+Mercedes,47,476,464,12,12
+Racing Bulls,11,292,307,-15,15
+Racing Bulls,15,284,315,-31,31
+Racing Bulls,16,255,331,-76,76
+Racing Bulls,21,328,301,27,27
+Racing Bulls,23,346,314,32,32
+Racing Bulls,33,359,332,27,27
+Racing Bulls,34,357,305,52,52
+Racing Bulls,37,294,316,-22,22
+Racing Bulls,41,257,336,-79,79
+Racing Bulls,42,255,311,-56,56
+Racing Bulls,45,278,341,-63,63
+Racing Bulls,48,382,316,66,66
+Red Bull,4,385,405,-20,20
+Red Bull,8,433,406,27,27
+Red Bull,10,252,389,-137,137
+Red Bull,11,329,392,-63,63
+Red Bull,15,389,404,-15,15
+Red Bull,17,307,369,-62,62
+Red Bull,19,287,399,-112,112
+Red Bull,21,353,412,-59,59
+Red Bull,38,405,447,-42,42
+Red Bull,40,390,405,-15,15
+Red Bull,49,430,395,35,35
+Williams,10,292,318,-26,26
+Williams,12,297,318,-21,21
+Williams,13,219,327,-108,108
+Williams,22,387,302,85,85
+Williams,28,308,320,-12,12
+Williams,33,317,314,3,3
+Williams,37,246,311,-65,65
+Williams,41,286,349,-63,63
+Williams,43,254,359,-105,105
+Williams,46,329,340,-11,11
